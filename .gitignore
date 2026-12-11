@@ -1,0 +1,9 @@
+# 系统文件
+.DS_Store
+._*
+Thumbs.db
+
+# 编辑器临时文件
+*.swp
+*.swo
+*~
