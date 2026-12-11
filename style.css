@@ -188,7 +188,8 @@ button {
 }
 
 button:enabled:hover,
-button[data-playing] {
+button[data-playing],
+button[aria-pressed="true"] {
   border-color: var(--blue);
   color: white;
   background: var(--blue);
@@ -274,7 +275,7 @@ button:disabled {
 .avatar-model {
   width: var(--avatar-size);
   visibility: hidden;
-  touch-action: pinch-zoom;
+  touch-action: none;
 }
 
 .avatar-model[data-ready] {
@@ -356,6 +357,13 @@ button:disabled {
 
   .actions {
     margin-top: 0;
+  }
+}
+
+@media (any-pointer: coarse) {
+  html,
+  body {
+    touch-action: pan-x pan-y;
   }
 }
 

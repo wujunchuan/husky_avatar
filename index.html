@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
   <meta name="description" content="一只会跟随光标、眨眼和点头的手绘哈士奇。">
   <meta name="theme-color" content="#f6f7f3">
   <title>哈士奇 · 互动头像</title>
@@ -24,7 +24,7 @@
       <section class="intro" aria-labelledby="page-title">
         <p class="eyebrow">手绘角色 <span aria-hidden="true">/</span> 2.5D 头像</p>
         <h1 id="page-title">哈士奇</h1>
-        <p class="description">一只会跟着你的光标转头的手绘小狗。</p>
+        <p class="description">一只会跟着你转头的手绘小狗。</p>
       </section>
 
       <div class="actions" role="group" aria-labelledby="actions-label">
@@ -33,6 +33,7 @@
           <button type="button" data-action="nod" disabled>点头</button>
           <button type="button" data-action="shake" disabled>摇头</button>
           <button type="button" data-action="blink" disabled>眨眼</button>
+          <button type="button" id="gyro-toggle" aria-pressed="false" hidden>陀螺仪</button>
         </div>
       </div>
 
